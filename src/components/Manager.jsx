@@ -9,7 +9,7 @@ const Manager = () => {
   const [passwordArray, setpasswordArray] = useState([]);
   const passwordRef = useRef();
   const ref = useRef();
-  const ownerInfo = { name: "Your Name", email: "your.email@example.com" };
+  const ownerInfo = { name: "Yashik Jain", email: "yashikjain.160805@gmail.com" };
 
   useEffect(() => {
     let passwords = localStorage.getItem("passwords");
