@@ -1,20 +1,20 @@
 import React from 'react'
 
 const Navbar = () => {
-  return (
-   <nav className='bg-purple-900 text-black flex justify-between items-center gap-10 px-4 h-12'>
-    <div className="logo font-bold">
-        Logo
-    </div>
-    <ul>
-        <li className='flex gap-10'>
-            <a className='hover:font-bold' href="">Home</a>
-            <a className='hover:font-bold' href="">About</a>
-            <a className='hover:font-bold' href="">Contact</a>
-        </li>
-    </ul>
-   </nav>
-  )
+    return (
+        <header className="bg-gradient-to-r from-purple-900 to-indigo-900 text-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="flex items-center justify-between h-16">
+                    <div className="flex items-center gap-4">
+                        <div className="text-2xl font-extrabold tracking-tight">Digital Heroes</div>
+                        <span className="hidden sm:inline text-sm text-slate-300">Password Manager</span>
+                    </div>
+
+                    {/* Navigation removed: no separate pages available in this project */}
+                </div>
+            </div>
+        </header>
+    )
 }
 
 export default Navbar
